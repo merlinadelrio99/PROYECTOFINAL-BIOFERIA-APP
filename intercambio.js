@@ -6,9 +6,9 @@
   const TIPOS = [['tapitas', 'Tapitas', '◉'], ['botellas', 'Botellas', '♧'], ['envases', 'Envases', '▤']];
   const COLORES = [['azul', 'Azul', '#2455a2'], ['rosa', 'Rosa', '#d81987'], ['naranja', 'Naranja', '#dc7a27'], ['mixto', 'Varios', 'linear-gradient(135deg,#2455a2 0 33%,#d81987 33% 66%,#dc7a27 66%)']];
   const PERSONAJES = [
-    ['tapita', 'Tapita', 'Lo oculto', '#1e3a8a'], ['tironcito', 'Tironcito', 'La tensión', '#df7524'],
-    ['vueltita', 'Vueltita', 'El giro', '#cf5262'], ['pistin', 'Pistín', 'La pista', '#089bb2'],
-    ['lucecita', 'Lucecita', 'La revelación', '#9451ae'], ['justito', 'Justito', 'El equilibrio', '#3a916b']
+    ['tapita', 'Tapita', 'Lo oculto', '#1e3a8a'], ['tironcito', 'Tironcito', 'La tensión', '#854391'],
+    ['vueltita', 'Vueltita', 'El giro', '#E35E13'], ['pistin', 'Pistín', 'La pista', '#089bb2'],
+    ['lucecita', 'Lucecita', 'La revelación', '#D39A2C'], ['justito', 'Justito', 'El equilibrio', '#EF55A9']
   ];
   const nuevo = () => ({ etapa: 'traer', cantidades: { tapitas: 0, botellas: 0, envases: 0 }, color: 'mixto', gramos: '', fondo: 600, personaje: 'tapita', bono: 0 });
   let data;
